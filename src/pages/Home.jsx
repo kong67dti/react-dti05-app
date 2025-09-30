@@ -35,7 +35,7 @@ export default function Home() {
           <br />
           <div className='flex mt-6'>
             <FaLinkedinIn className='mr-2 text-4xl bg-white text-black p-2 rounded-full' />
-            <FaGithub className='mr-2 text-4xl bg-white text-black p-2 rounded-full' />
+            <FaGithub className='mr-2 text-4xl bg-black text-white  rounded-full' />
           </div>
         </div>
 
@@ -46,7 +46,7 @@ export default function Home() {
 
       {/* ส่วนล่าง: รูปภาพ img1 - img9 */}
       
-        <div className='flex items-center justify-center mt-10'>
+        <div className='flex items-center justify-center mt-30 mr-30' >
             <img className='w-8 mx-4' src={img1} alt="img1" />
             <img className='w-8 mx-4' src={img2} alt="img2" />
             <img className='w-8 mx-4' src={img3} alt="img3" />
